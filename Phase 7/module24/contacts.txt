@@ -1,0 +1,2 @@
+Name: Alice Smith, Email: alice.smith@example.com, Phone: 123-456-7890, DOB: 1990-05-21 (Age: 35), Added on: 2026-01-23 12:29:17
+Name: Bob Johnson, Email: bob_johnson@company.co.in, Phone: 555-555-5555, DOB: 1985-11-30 (Age: 40), Added on: 2026-01-23 12:29:17
